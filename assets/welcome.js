@@ -1,4 +1,4 @@
-/* Splash de bienvenue + bannière d'offres — Pêche Sportive Masoala
+/* Splash de bienvenue + bannière d'offres — Manga Beach Fishing Club
    Pour modifier les offres : changer uniquement la section CONFIG ci-dessous. */
 (function(){
   /* ===== CONFIG ===== */
